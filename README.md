@@ -8,6 +8,7 @@
 
 ### Algorithm
 
+- (2026.09) [Tail-Likelihood Reinforcement Learning](https://arxiv.org/abs/2609.02987), [Ramasubramanian+]
 - (2026.02) [Maximum Likelihood Reinforcement Learning](https://arxiv.org/abs/2602.02710), [Tajwar+]
 - (2025.12) [Stabilizing Reinforcement Learning with LLMs: Formulation and Practices](https://www.arxiv.org/abs/2512.01374), [Zheng+]
 - (2025.10) [Stabilizing MoE Reinforcement Learning by Aligning Training and Inference Routers](https://arxiv.org/abs/2510.11370), [Ma+]
